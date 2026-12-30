@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.17.4] - 2026-12-30
+
+- Security update: requires pyrage 1.2.3 or newer.
+
+Dependency manifests only, so no council review (local review in a comment). gitleaks ran in the pre-commit hook.
+
+AI-Model: claude-opus-5-6
+
 ## [0.17.3] - 2026-11-09
 
 ### Added
