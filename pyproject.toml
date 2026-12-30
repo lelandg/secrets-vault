@@ -25,11 +25,11 @@ dependencies = [
     "textual>=0.80",
     "tomlkit>=0.12",
     "pyperclip>=1.9",
-    "pyrage>=1.2",
+    "pyrage>=1.2.3",
 ]
 
 [project.optional-dependencies]
-dev = ["pytest>=8", "pytest-asyncio>=0.24"]
+dev = ["pytest>=9.0.3", "pytest-asyncio>=0.24"]
 
 [project.urls]
 Homepage = "https://github.com/lelandg/secrets-vault"
